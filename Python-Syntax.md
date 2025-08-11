@@ -1,7 +1,7 @@
 ## 1. 입출력
 
 
-```
+```python
 # 입력
 n = int(input()) # 정수 입력
 arr = list(map(int, input().split())) # 공백 구분 정수 리스트
